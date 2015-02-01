@@ -1,0 +1,1 @@
+![Poster](https://github.com/taivokasper/repository-visualizer/blob/master/poster/repo-visualizer.png)
